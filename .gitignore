@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+.sync-meta/
+dist/
+build/
+.env
+.env.*
+!.env.example
