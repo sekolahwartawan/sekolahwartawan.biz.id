@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "ISI DENGAN NAMA GITHUB",
+  "name": "sekolahwartawan-biz-id",
   "main": "_worker.js",
   "compatibility_date": "2025-09-27",
   "observability": {
@@ -15,7 +15,7 @@
     "nodejs_compat"
   ],
   "vars": {
-    "ALLOWED_ORIGINS": "https://prodig.zhost.digital,https://www.prodig.zhost.digital",
+    "ALLOWED_ORIGINS": "https://sekolahwartawan.biz.id,https://www.sekolahwartawan.biz.id",
     "APP_GAS_URL": "ISI LINK WEB APP GAS",
     "MOOTA_GAS_URL": "ISI LINK WEB APP GAS",
     "MOOTA_TOKEN": "TOKEN MOOTA"

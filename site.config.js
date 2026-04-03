@@ -14,17 +14,17 @@
  */
 var SITE_CONFIG = {
     // ── Domain Utama (Production) ──────────────────────────
-    PRIMARY_DOMAIN: 'cepat.icu',
+    PRIMARY_DOMAIN: 'sekolahwartawan.biz.id',
 
     // ── Daftar Domain yang Diizinkan ───────────────────────
     ALLOWED_DOMAINS: [
-        'cepat.icu',
-        'www.cepat.icu'
+        'sekolahwartawan.biz.id',
+        'www.sekolahwartawan.biz.id'
     ],
 
     // ── Pattern Subdomain yang Diizinkan ───────────────────
     ALLOWED_SUBDOMAIN_SUFFIXES: [
-        '.cepat.icu'
+        '.sekolahwartawan.biz.id'
     ],
 
     // ── Cloudflare Pages Preview ───────────────────────────
