@@ -1,4 +1,4 @@
-# Zhost Installer Package
+# Sekolah Wartawan Installer Package
 
 Folder ini adalah paket distribusi user yang sudah dipangkas dari file development.
 

@@ -1,7 +1,7 @@
 {
-  "name": "cepaticu3-installer",
+  "name": "sekolahwartawan",
   "private": true,
-  "description": "Distribution-ready installer package for CepatIcu3",
+  "description": "Distribution-ready installer package for Sekolah Wartawan",
   "scripts": {
     "setup": "node setup.js",
     "validate": "node validate-config.js",

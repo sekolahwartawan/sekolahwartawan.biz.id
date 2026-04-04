@@ -165,7 +165,7 @@ async function main() {
         rl.close();
 
         // Step 4: Generate files
-        console.log('\n  Langkah 4: Generating Konfigurasi...');
+        console.log('\n  Langkah 4: Menghasilkan Konfigurasi...');
         console.log('  ────────────────────────────────────');
 
         const projectDir = __dirname;
