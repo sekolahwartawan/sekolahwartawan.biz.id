@@ -16,8 +16,8 @@
   ],
   "vars": {
     "ALLOWED_ORIGINS": "https://sekolahwartawan.biz.id,https://www.sekolahwartawan.biz.id",
-    "APP_GAS_URL": "ISI LINK WEB APP GAS",
-    "MOOTA_GAS_URL": "ISI LINK WEB APP GAS",
+    "APP_GAS_URL": "https://script.google.com/macros/s/AKfycbw-XkBtBV5bsPlfMV6R8g4NjlvFATBjkv5pNAzCXVES5cqLXAiNpd1Bz3alTvOwnHHi_g/exec",
+    "MOOTA_GAS_URL": "https://script.google.com/macros/s/AKfycbw-XkBtBV5bsPlfMV6R8g4NjlvFATBjkv5pNAzCXVES5cqLXAiNpd1Bz3alTvOwnHHi_g/exec",
     "MOOTA_TOKEN": "TOKEN MOOTA",
     "FONNTE_TOKEN": "ISI TOKEN FONNTE"
   }
