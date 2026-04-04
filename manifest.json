@@ -28,7 +28,8 @@
     "wrangler.jsonc"
   ],
   "includeDirectories": [
-    "assets"
+    "assets",
+    "scripts"
   ],
   "runtimeDependencies": [],
   "requiredRuntimeFiles": [
