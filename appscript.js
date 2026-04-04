@@ -7,7 +7,7 @@ const ss = SpreadsheetApp.getActiveSpreadsheet();
 const SCRIPT_CONFIG = {
   // SCRIPT_URL sengaja tidak di-hardcode untuk menghindari exposure endpoint di source.
   // Set via Script Properties: APP_SCRIPT_URL jika memang diperlukan.
-  SCRIPT_URL: "",
+  SCRIPT_URL: "https://script.google.com/macros/s/AKfycbw-XkBtBV5bsPlfMV6R8g4NjlvFATBjkv5pNAzCXVES5cqLXAiNpd1Bz3alTvOwnHHi_g/exec",
   ENV: "production"
 };
 

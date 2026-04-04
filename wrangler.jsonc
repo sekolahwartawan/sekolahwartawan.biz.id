@@ -18,6 +18,7 @@
     "ALLOWED_ORIGINS": "https://sekolahwartawan.biz.id,https://www.sekolahwartawan.biz.id",
     "APP_GAS_URL": "ISI LINK WEB APP GAS",
     "MOOTA_GAS_URL": "ISI LINK WEB APP GAS",
-    "MOOTA_TOKEN": "TOKEN MOOTA"
+    "MOOTA_TOKEN": "TOKEN MOOTA",
+    "FONNTE_TOKEN": "ISI TOKEN FONNTE"
   }
 }
